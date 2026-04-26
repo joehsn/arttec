@@ -1,0 +1,149 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "slug": "fanshy",
+      "title": "Fanshy",
+      "category": "Restaurant",
+      "eyebrow": "Hospitality Fit-Out",
+      "location": "Cairo, Egypt",
+      "year": "2024",
+      "clientType": "Hospitality Brand",
+      "image": "/assets/images/projects/fanshy_1.png",
+      "summary": "A full-scope hospitality project blending construction, finishing, and decorative work into a refined dining environment.",
+      "description": "Art-Tec was honored to bring the vision of Fanshy Restaurant to life through a full-scope project that included construction, interior finishing, and custom decorative work. This collaboration reflects our deep understanding of the hospitality industry's need for spaces that are not only visually captivating but also functional and inviting.",
+      "approach": "With a focus on blending modern aesthetics with cultural sophistication, the space was transformed into a refined dining environment that elevates the customer experience and aligns closely with the Fanshy brand. From the first brick to the final decorative touch, Art-Tec delivered a seamless, detail-driven result that supports Fanshy's ambition to become a standout name in the culinary scene.",
+      "outcomes": [
+        "A dining experience shaped around atmosphere and brand coherence.",
+        "Turn-key delivery from design coordination through final execution.",
+        "A hospitality setting that feels both sophisticated and inviting."
+      ],
+      "services": [
+        "Construction",
+        "Interior Finishing",
+        "Custom Decorative Work",
+        "MEP Design Package",
+        "Turn-Key Delivery"
+      ],
+      "gallery": [
+        "/assets/images/projects/fanshy_1.png",
+        "/assets/images/projects/fanshy_2.png",
+        "/assets/images/projects/fanshy_3.png"
+      ],
+      "blueprints": [
+        "/assets/images/projects/fanshy_bp_1.png",
+        "/assets/images/projects/fanshy_bp_2.png"
+      ],
+      "branches": [
+        {
+          "name": "Golden Plaza Branch",
+          "delivery": "The project was handled from design coordination up to turn-key delivery.",
+          "package": "MEP Design Package",
+          "areaSqM": 120,
+          "floors": 1
+        },
+        {
+          "name": "El Korba Branch",
+          "delivery": "The project was handled from design coordination up to turn-key delivery.",
+          "package": "MEP Design Package",
+          "areaSqM": 250,
+          "floors": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "medad",
+      "title": "Medad",
+      "category": "Bookshop",
+      "eyebrow": "Cultural Retail Interior",
+      "location": "Al Rehab, Egypt",
+      "year": "2023",
+      "clientType": "Bookshop Brand",
+      "image": "/assets/images/projects/medad.png",
+      "summary": "A complete cultural retail environment where construction, finishing, and thematic branding support a richer reading experience.",
+      "description": "Art-Tec was proud to collaborate with Medad Bookshop, a distinguished name in the literary and cultural scene, to deliver a complete solution encompassing store construction, interior finishing, and thematic branding. This project allowed us to merge functionality with atmosphere, creating a space where books, design, and experience meet.",
+      "approach": "From the architectural layout to the finest decorative touches, the work focused on building an inviting and intellectually rich environment. The aim was to reflect the spirit of the brand: thoughtful, elegant, and deeply connected to the reader's journey. Art-Tec delivered a space that serves not only as a retail outlet but also as a cultural destination.",
+      "outcomes": [
+        "A compact retail footprint made richer through atmosphere and identity.",
+        "A bookshop environment that feels thoughtful, elegant, and welcoming.",
+        "A branded space designed as both retail outlet and cultural destination."
+      ],
+      "services": [
+        "Construction",
+        "Interior Finishing",
+        "Thematic Branding",
+        "MEP Design Package",
+        "Turn-Key Delivery"
+      ],
+      "gallery": ["/assets/images/projects/medad.png"],
+      "blueprints": ["/assets/images/projects/meded_bp_1.png"],
+      "branches": [
+        {
+          "name": "The Yard Mall Al Rehab",
+          "delivery": "The project was handled from design coordination up to turn-key delivery.",
+          "package": "MEP Design Package",
+          "areaSqM": 32,
+          "floors": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "lc-waikiki",
+      "title": "LC WAIKIKI",
+      "category": "Retail",
+      "eyebrow": "International Brand Fit-Out",
+      "location": "Cairo, Egypt",
+      "year": "2024",
+      "clientType": "International Fashion Retailer",
+      "image": "/assets/images/projects/lc_waikiki_1.png",
+      "summary": "A full-scale retail delivery aligned with international brand standards across construction, finishing, and in-store branding.",
+      "description": "Art-Tec is proud to have partnered with LC Waikiki, one of the leading international fashion retailers, to deliver a full-scale project involving store construction, interior finishing, and in-store branding. This collaboration reflects our deep experience in the retail sector, where precision, aesthetics, and brand consistency are essential.",
+      "approach": "The team worked closely with LC Waikiki's global standards to create a retail environment that is both modern and customer-focused, ensuring a smooth integration of design, layout, and brand identity. From structural execution to the smallest visual detail, Art-Tec helped create a dynamic shopping space that enhances the customer journey and strengthens LC Waikiki's presence in the local market.",
+      "outcomes": [
+        "Brand standards translated into a clear and modern retail environment.",
+        "Large-format commercial spaces delivered through detail-led coordination.",
+        "A shopping experience designed to support customer flow and visibility."
+      ],
+      "services": [
+        "Store Construction",
+        "Interior Finishing",
+        "In-Store Branding",
+        "MEP Design Package",
+        "Turn-Key Delivery"
+      ],
+      "gallery": [
+        "/assets/images/projects/lc_waikiki_1.png",
+        "/assets/images/projects/lc_waikiki_2.png",
+        "/assets/images/projects/lc_waikiki_3.png",
+        "/assets/images/projects/lc_waikiki_4.png",
+        "/assets/images/projects/lc_waikiki_5.png",
+        "/assets/images/projects/lc_waikiki_6.png"
+      ],
+      "blueprints": [
+        "/assets/images/projects/lc_waikiki_bp_1.png",
+        "/assets/images/projects/lc_waikiki_bp_2.png",
+        "/assets/images/projects/lc_waikiki_bp_3.png",
+        "/assets/images/projects/lc_waikiki_bp_4.png",
+        "/assets/images/projects/lc_waikiki_bp_5.png"
+      ],
+      "branches": [
+        {
+          "name": "All Seasons Park Madinaty",
+          "delivery": "The project was handled from design coordination up to turn-key delivery.",
+          "package": "MEP Design Package",
+          "areaSqM": 1705,
+          "floors": 2
+        },
+        {
+          "name": "Mall of Arabia",
+          "delivery": "The project was handled from design coordination up to turn-key delivery.",
+          "package": "MEP Design Package",
+          "areaSqM": 1886,
+          "floors": 1
+        }
+      ]
+    }
+  ]
+}
